@@ -16,13 +16,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Generate dark & light contribution snakes
+      - name: Generate Obsidian & Papel contribution snakes
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=#22d3ee&color_dots=#161626,#3b1d7a,#5b21b6,#8b5cf6,#c084fc
-            dist/github-snake-light.svg?palette=github-light&color_snake=#0891b2&color_dots=#ebeef7,#ddd6fe,#a78bfa,#7c3aed,#5b21b6
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#7dd3fc&color_dots=#16161b,#4a4134,#7d6d58,#b89f7d,#dac5a7
+            dist/github-snake-light.svg?palette=github-light&color_snake=#0e7490&color_dots=#ece7dc,#b9c8d9,#6d8eb3,#3b618a,#1e3a5f
 
       - name: Publish SVGs to output branch
         env:
