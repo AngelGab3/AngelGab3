@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="100%" role="img" aria-label="Gabriel Velázquez — Computational Physics &amp; AI">
+  <defs>
+    <clipPath id="clip-paper">
+      <rect x="0.5" y="0.5" width="1199" height="219" rx="4"/>
+    </clipPath>
+    <path id="orbit-path-paper" d="M 885,110 A 135,38 -22 1,1 1135,110 A 135,38 -22 1,1 885,110 Z"/>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+    .serif { font-family: 'Instrument Serif', 'Newsreader', Georgia, serif; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    @keyframes slowDrift {
+      0%, 100% { transform: rotate(-22deg); }
+      50% { transform: rotate(-16deg); }
+    }
+    .geodesic-ring {
+      transform-origin: 1010px 110px;
+      animation: slowDrift 14s ease-in-out infinite;
+    }
+  </style>
+
+  <g clip-path="url(#clip-paper)">
+    <rect width="1200" height="220" fill="#f5f1e8"/>
+
+    <!-- Minimalist editorial typography -->
+    <text x="56" y="64" class="mono" font-size="11" letter-spacing="2.2" fill="#555b68">
+      UDLAP · COMPUTATIONAL PHYSICS &amp; AI
+    </text>
+
+    <text x="56" y="124" class="sans" font-size="44" font-weight="300" letter-spacing="-1" fill="#171a21">
+      Gabriel <tspan class="serif" font-style="italic" font-weight="400" fill="#1e3a5f" font-size="48">Velázquez</tspan>
+    </text>
+
+    <text x="56" y="160" class="sans" font-size="15.5" font-weight="400" fill="#555b68">
+      Quantum Computing · Differential Geometry · Scientific Deep Learning
+    </text>
+
+    <!-- Quiet architectural geodesic curves (right) -->
+    <g>
+      <circle cx="1010" cy="110" r="64" fill="none" stroke="rgba(30, 58, 95, 0.22)" stroke-width="1"/>
+      <ellipse cx="1010" cy="110" rx="135" ry="38" transform="rotate(-22 1010 110)" fill="none" stroke="rgba(30, 58, 95, 0.34)" stroke-width="1"/>
+      <ellipse cx="1010" cy="110" rx="112" ry="28" fill="none" stroke="rgba(30, 58, 95, 0.16)" stroke-width="1" class="geodesic-ring"/>
+      <ellipse cx="1010" cy="110" rx="64" ry="20" transform="rotate(28 1010 110)" fill="none" stroke="rgba(14, 116, 144, 0.26)" stroke-width="1"/>
+
+      <!-- Single quiet optical teal state point tracing the primary geodesic -->
+      <circle r="3.4" fill="#0e7490">
+        <animateMotion dur="14s" repeatCount="indefinite" rotate="auto">
+          <mpath href="#orbit-path-paper"/>
+        </animateMotion>
+      </circle>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="219" rx="4" fill="none" stroke="rgba(23, 26, 33, 0.14)" stroke-width="1"/>
+</svg>
