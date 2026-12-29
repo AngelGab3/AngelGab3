@@ -28,14 +28,14 @@ Physics Honors undergraduate at **UDLAP** (*GPA 9.5/10 · 100% STEM Scholarship*
 | [**Diffractive Neural Networks (D²NN)**](https://github.com/AngelGab3/Final_Project_Optics_Difractive_Neural_Networks) | Band-limited angular spectrum optics and Wirtinger backpropagation in PyTorch |
 | [**Geometry_and_Physics**](https://github.com/AngelGab3/Geometry_and_Physics) | LaTeX notes from vector calculus to Cartan frames and symplectic mechanics |
 | [**GalaxyAE**](https://github.com/AngelGab3/GalaxyAE) · [**MaNGA-DESOM**](https://github.com/AngelGab3/MaNGA-DESOM) | Autoencoders and Deep SOMs for spectroscopic galaxy clustering & redshift |
-| [**Gota Poblana**](https://github.com/RoshTzsche/gota_poblana) | Adaptive HOCl/pH dosing with ESP32-S3, Flutter, and HIL simulator (*2nd Place Hackatón Puebla*) |
+| [**Gota Poblana**](https://github.com/RoshTzsche/gota_poblana) | Adaptive HOCl/pH embedded dosing system with ESP32 (*2nd Place Hackatón Puebla*) |
 | [**VIZ-AI**](https://angelgab3.github.io/en/projects/infomatrix-visual-assistant/) ([Press](https://blog.udlap.mx/blog/2026/06/30/oro-para-estudiantes-de-la-udlap-en-certamen-iberoamericano-de-ciencia-y-tecnologia/)) | Offline wearable AI visual assistant (*Gold Medal, XX Infomatrix Iberoamérica*) |
 | [**Summer Lectures 2026**](https://github.com/AngelGab3/Summer-Lectures-2026.-Deep-Learning-A-Mathematical-Physics-Approach) | Lecture series linking numerical analysis and geometry to deep learning |
 
 ### Focus & Tools
 
-- **Physics & AI:** `Python` · `PyTorch` · `TensorFlow` · `Qiskit` · `MATLAB` · `C` · `LaTeX`
-- **Systems & Hardware:** `ESP32-S3` · `Custom PCBs` · `Arduino` · `Flutter` · `Swift` · `MQTT`
+- **Physics & AI:** `Python` · `PyTorch` · `TensorFlow` · `scikit-learn` · `Qiskit` · `C` · `MATLAB` · `LaTeX`
+- **Hardware & Workflow:** `ESP32` · `Custom PCBs` · `Arduino` · `Raspberry Pi` · `Git`
 
 ---
 
